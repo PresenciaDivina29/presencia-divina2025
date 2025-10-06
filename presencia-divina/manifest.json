@@ -1,0 +1,18 @@
+{
+  "name": "Presencia Divina",
+  "short_name": "Presencia Divina",
+  "description": "Tu encuentro diario con Dios",
+  "start_url": "./presencia-divina.html",
+  "display": "standalone",
+  "background_color": "#9333ea",
+  "theme_color": "#9333ea",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
